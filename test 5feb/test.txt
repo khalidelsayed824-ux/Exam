@@ -1,0 +1,50 @@
+Section B — Multiple Choice Questions (12 pts)
+1. Which STL container does NOT support iterators?
+C) stack
+
+2. Which operation is NOT directly supported by a stack?
+D) random access
+
+3. What happens when you access an out-of-range index in a vector?
+B) Runtime error or undefined behavior
+
+4. Which STL container allows insertion/removal from both ends
+efficiently?
+B) deque
+
+5. Which data structure follows the LIFO principle?
+B) Stack
+
+6. What is the average time complexity of accessing a vector element by
+index?
+A) O(1)
+
+****************************************************************************************************************
+1. What is the advantage of using STL containers instead of raw arrays?
+* STL containers have functions that help you handle data easily and efficiently
+
+2. Explain the difference between vector and deque.
+* vector = dynamic array - better at random access
+* deque = double ended queue - better at inserting and deleting from both sides
+
+3.When would you prefer using a stack over a queue?
+*stack= last in , first out
+*queue = first in , first out 
+
+4. What is time complexity? Why is it important?
+*calculate the time to run your program or function 
+* improving the code 
+
+5.What happens internally when a vector runs out of capacity?
+*first,creating new vector larger than old vector 
+second , copying all data to the new vector and adding the new data
+
+6. What is the difference between pass by value and pass by reference?
+*pass by value = A copy of the variable is passed to the function any changes made within the function do not affect the original variable.
+
+*pass by reference = The address of the original variable is passed to the function any changes within the function directly affect the original variable 
+ 
+
+
+
+
